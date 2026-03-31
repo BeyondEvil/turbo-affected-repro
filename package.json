@@ -1,5 +1,8 @@
 {
   "name": "turbo-affected-repro",
   "private": true,
-  "packageManager": "pnpm@10.28.0"
+  "packageManager": "pnpm@10.28.0",
+  "devDependencies": {
+    "turbo": "2.9.2-canary.2"
+  }
 }

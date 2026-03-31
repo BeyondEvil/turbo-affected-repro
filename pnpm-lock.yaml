@@ -6,7 +6,11 @@ settings:
 
 importers:
 
-  .: {}
+  .:
+    devDependencies:
+      turbo:
+        specifier: 2.9.2-canary.2
+        version: 2.9.2-canary.2
 
   apps/web:
     dependencies:
@@ -15,3 +19,68 @@ importers:
         version: link:../../packages/common
 
   packages/common: {}
+
+packages:
+
+  '@turbo/darwin-64@2.9.2-canary.2':
+    resolution: {integrity: sha512-nexlU87CrupCpTjxARsxiSYHbFz4Ej089C66wKoJhfnEr7fAbAfgy8CVwjS9rEinLhCd7SXx1XBTP2/Acu+TuA==}
+    cpu: [x64]
+    os: [darwin]
+
+  '@turbo/darwin-arm64@2.9.2-canary.2':
+    resolution: {integrity: sha512-tguYhAxrHcpL9Pq/+quZGTgzzJrtggia+5+Mjaogoirqdv+fDh9e+pqAhqyTMAypewzrA3xC1/JeYkbRREopAg==}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@turbo/linux-64@2.9.2-canary.2':
+    resolution: {integrity: sha512-BEgcDXMzx1zcS9Q1B2fG5fPXbfgYv6V6zyuTSu8iJJ5/nfKZDh5uUFuz6zmIlNGO8nIWIKAMiIxj3ODhUg9cNw==}
+    cpu: [x64]
+    os: [linux]
+
+  '@turbo/linux-arm64@2.9.2-canary.2':
+    resolution: {integrity: sha512-kNKZkFRxksVkFshDLoibsq4jDGh6Ls/C+MPspx1ECM673uG25becB2P0an5VLSiPKq9qn0Og4koyMVdXDa+CWA==}
+    cpu: [arm64]
+    os: [linux]
+
+  '@turbo/windows-64@2.9.2-canary.2':
+    resolution: {integrity: sha512-fTo5b/nLK3woIrlKPqvFZ6kNXSdoywCZuLFIEOyVVwyFnMcTgnEUh/yNBDW3wf/D59m6GojeNvHzIWwr4Z1LhQ==}
+    cpu: [x64]
+    os: [win32]
+
+  '@turbo/windows-arm64@2.9.2-canary.2':
+    resolution: {integrity: sha512-TezwwmZ5x5MihaiSJa5iFHzit9x5k5wOXrKirGwczeby4RcQ3Aq+ALxj55IZbdOPrd6nLjOQijXyg7p291BzEQ==}
+    cpu: [arm64]
+    os: [win32]
+
+  turbo@2.9.2-canary.2:
+    resolution: {integrity: sha512-p98bv2lJB3zWe8/bxTF5GQCm+btnNRcXwtmJbRSrTwhSBPWYCfAbo82eGNpl+Bi59V9WVTyCogHLK+iRelLxcA==}
+    hasBin: true
+
+snapshots:
+
+  '@turbo/darwin-64@2.9.2-canary.2':
+    optional: true
+
+  '@turbo/darwin-arm64@2.9.2-canary.2':
+    optional: true
+
+  '@turbo/linux-64@2.9.2-canary.2':
+    optional: true
+
+  '@turbo/linux-arm64@2.9.2-canary.2':
+    optional: true
+
+  '@turbo/windows-64@2.9.2-canary.2':
+    optional: true
+
+  '@turbo/windows-arm64@2.9.2-canary.2':
+    optional: true
+
+  turbo@2.9.2-canary.2:
+    optionalDependencies:
+      '@turbo/darwin-64': 2.9.2-canary.2
+      '@turbo/darwin-arm64': 2.9.2-canary.2
+      '@turbo/linux-64': 2.9.2-canary.2
+      '@turbo/linux-arm64': 2.9.2-canary.2
+      '@turbo/windows-64': 2.9.2-canary.2
+      '@turbo/windows-arm64': 2.9.2-canary.2
