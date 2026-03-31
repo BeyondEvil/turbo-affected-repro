@@ -1,0 +1,5 @@
+{
+  "name": "turbo-affected-repro",
+  "private": true,
+  "packageManager": "pnpm@10.28.0"
+}

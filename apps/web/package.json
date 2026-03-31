@@ -1,0 +1,11 @@
+{
+  "name": "@repro/web",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@repro/common": "workspace:*"
+  },
+  "scripts": {
+    "build": "echo 'building web' && mkdir -p dist && cp node_modules/@repro/common/dist/index.js dist/common.js && echo 'built' > dist/index.js"
+  }
+}
